@@ -1,0 +1,20 @@
+{
+  "name": "gpustat",
+  "package": "gpustat",
+  "version": "1.0.0",
+  "title": "مكتبة gpustat — مكتبة gpustat للغة APL للغة APL",
+  "description": "مكتبة gpustat للغة APL. كلمات عربية للغة APL تلف حزمة gpustat.",
+  "entry": "gpustat_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "gpustat"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "gpustat"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-gpustat"
+}
